@@ -1,0 +1,155 @@
+[
+  {
+    "id": "rt-500",
+    "name": "Roto Tank 500 Litres",
+    "price": 10500,
+    "category": "Water Storage",
+    "img": "https://www.rotomoulders.com/wp-content/uploads/2023/04/roto-tanks.png",
+    "desc": "Compact water tank ideal for homes and small businesses. Food-grade, UV-stabilized, tough rotomoulded body.",
+    "inStock": true
+  },
+  {
+    "id": "rt-1000",
+    "name": "Roto Tank 1000 Litres",
+    "price": 16500,
+    "category": "Water Storage",
+    "img": "https://www.rotomoulders.com/wp-content/uploads/2023/04/roto-tanks.png",
+    "desc": "Everyday storage tank with strong ribs and durable lid. Suitable for indoor/outdoor installation.",
+    "inStock": true
+  },
+  {
+    "id": "rt-2000",
+    "name": "Roto Tank 2000 Litres",
+    "price": 29500,
+    "category": "Water Storage",
+    "img": "https://www.rotomoulders.com/wp-content/uploads/2023/04/roto-tanks.png",
+    "desc": "Family-size tank for reliable water reserves. Works well with pumps and gravity feed.",
+    "inStock": true
+  },
+  {
+    "id": "rt-3000h",
+    "name": "Horizontal Septic Tank 3000 Litres",
+    "price": 78000,
+    "category": "Septic & Sanitation",
+    "img": "https://www.rotomoulders.com/wp-content/uploads/2023/03/Horizontal-Tank-3000-litres-1.jpg",
+    "desc": "Space-saving horizontal septic tank. Heavy-duty structure designed for long service life.",
+    "inStock": true
+  },
+  {
+    "id": "rt-5000",
+    "name": "Roto Tank 5000 Litres",
+    "price": 69500,
+    "category": "Water Storage",
+    "img": "https://www.rotomoulders.com/wp-content/uploads/2023/04/roto-tanks.png",
+    "desc": "Large-capacity tank for estates, schools, and projects. Built for strength and stability.",
+    "inStock": true
+  },
+  {
+    "id": "rdr-90",
+    "name": "Drum 90 Litres",
+    "price": 3615,
+    "category": "Drums",
+    "img": "https://www.rotomoulders.com/wp-content/uploads/2023/04/roto-tanks.png",
+    "desc": "Multipurpose drum for storage and handling. Durable design for everyday use.",
+    "inStock": true
+  },
+  {
+    "id": "mh-001",
+    "name": "Pallet Box 1200L",
+    "price": 46800,
+    "category": "Material Handling",
+    "img": "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=900&q=80",
+    "desc": "Heavy-duty pallet box for storage and transport in warehouses and factories.",
+    "inStock": true
+  },
+  {
+    "id": "mh-002",
+    "name": "Pallet Box 610L",
+    "price": 35500,
+    "category": "Material Handling",
+    "img": "https://images.unsplash.com/photo-1600878459108-617a25353722?auto=format&fit=crop&w=900&q=80",
+    "desc": "Stackable, easy-clean plastic pallet box. Ideal for bulk handling.",
+    "inStock": true
+  },
+  {
+    "id": "mh-003",
+    "name": "Insulated Cooler Box 80L",
+    "price": 13200,
+    "category": "Material Handling",
+    "img": "https://images.unsplash.com/photo-1598514982201-995ccf0a2b40?auto=format&fit=crop&w=900&q=80",
+    "desc": "High-performance cooler box for cold-chain logistics and catering.",
+    "inStock": true
+  },
+  {
+    "id": "mh-004",
+    "name": "Insulated Cooler Box 25L",
+    "price": 6500,
+    "category": "Material Handling",
+    "img": "https://images.unsplash.com/photo-1624996379697-f01d168b1a52?auto=format&fit=crop&w=900&q=80",
+    "desc": "Portable cooler box for deliveries, events, and retail transport.",
+    "inStock": true
+  },
+  {
+    "id": "mh-005",
+    "name": "Toolbox 60L (Heavy Duty)",
+    "price": 5800,
+    "category": "Material Handling",
+    "img": "https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?auto=format&fit=crop&w=900&q=80",
+    "desc": "Rugged storage box for tools and components. Strong latches and handles.",
+    "inStock": true
+  },
+  {
+    "id": "mh-006",
+    "name": "Grit Bin 200L",
+    "price": 18700,
+    "category": "Material Handling",
+    "img": "https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?auto=format&fit=crop&w=900&q=80",
+    "desc": "Secure grit/salt storage for facilities and road maintenance.",
+    "inStock": true
+  },
+  {
+    "id": "mh-007",
+    "name": "Stack & Nest Crate 50L",
+    "price": 2200,
+    "category": "Material Handling",
+    "img": "https://images.unsplash.com/photo-1586521995568-39abaa0c2311?auto=format&fit=crop&w=900&q=80",
+    "desc": "Ventilated crate for storage and distribution. Stackable and nestable design.",
+    "inStock": true
+  },
+  {
+    "id": "rt-60l-tap",
+    "name": "60 Litre Cylindrical Tank with TAP",
+    "category": "Water Storage",
+    "priceText": "KShs 4,620.00 \u2013 KShs 4,851.00",
+    "stock": "In Stock",
+    "image": "https://www.rotomoulders.com/wp-content/uploads/2023/03/60-Litre-Cylindrical-Tank-with-TAP.png",
+    "description": "Perfect for small-scale water storage and domestic use, this 60-litre cylindrical tank comes equipped with a built-in tap for convenient water dispensing. Its sturdy plastic construction resists cracking and fading, ensuring long-term reliability."
+  },
+  {
+    "id": "rt-underground-tank",
+    "name": "Underground Water Tanks",
+    "category": "Water Storage",
+    "priceText": "KShs 22,215.00 \u2013 KShs 146,758.00",
+    "stock": "In Stock",
+    "image": "https://www.rotomoulders.com/wp-content/uploads/2023/04/UNDERGROUND-TANK.png",
+    "description": "Out of Sight. Always Reliable. Maximize your space with Roto\u2019s Underground Water Tanks\u2014ideal for rainwater harvesting, commercial properties, and space-restricted areas. Tough, leak-proof, and designed to handle soil pressure, these tanks keep your water secure and out of view."
+  },
+  {
+    "id": "rt-vertical-septic",
+    "name": "Vertical Septic Tank",
+    "category": "Waste & Sanitation",
+    "priceText": "KShs 56,940.00 \u2013 KShs 176,558.00",
+    "stock": "In Stock",
+    "image": "https://www.rotomoulders.com/wp-content/uploads/2023/04/vertical-septic-tank.png",
+    "description": "Vertical septic tank. Available sizes: 1700ltrs, 2700ltrs, 3700ltrs, 4500ltrs, 6000ltrs."
+  },
+  {
+    "id": "rt-sanitary-bin-rstb01",
+    "name": "Hand Operated Sanitary Bin RSTB01",
+    "category": "Sanitation Products",
+    "priceText": "KShs 3,575.00",
+    "stock": "In Stock",
+    "image": "https://www.rotomoulders.com/wp-content/uploads/2023/03/img-1-90.jpg",
+    "description": "A hygienic and easy-to-use sanitary bin with a manual hand-operated lid. Designed for washrooms and offices, offering odor control, ease of cleaning, and durability. Dimensions: 29\u00d718\u00d754 cm. Weight: 4 kgs."
+  }
+]
